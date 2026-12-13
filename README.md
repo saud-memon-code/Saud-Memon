@@ -1,32 +1,31 @@
+# 👋 Hi, I'm Saud Memon
 
-<h1 align="center">👋 Hi, I'm Saud Memon</h1>
+### 💻 Aspiring Frontend Developer | Karachi, Pakistan 🇵🇰
 
-<h3 align="center">💻 Aspiring Frontend Developer | Karachi, Pakistan 🇵🇰</h3>
-
-<p align="center">
-  Passionate about building responsive, creative and user-friendly websites.
-</p>
+I enjoy creating modern, responsive, and user-friendly websites. I'm passionate about learning new technologies and turning ideas into real-world projects.
 
 ---
 
 ## 🙋‍♂️ About Me
 
-- 💻 I am an aspiring Frontend Developer.
+- 💻 Aspiring Frontend Developer.
 - 🌐 Completed HTML and CSS.
 - 📚 Currently learning JavaScript.
-- 🎨 Exploring Tailwind CSS and Figma.
+- 🎓 Learning Web Development at Saylani (SMIT).
 - 🚀 Building projects to improve my development skills.
-- 🎯 Always learning and improving my coding journey.
+- 🌱 Always learning and growing as a developer.
 
 ---
 
+## 🛠️ Skills & Technologies
 
-## 🛠️ My Skills & Tools
+**Frontend Development**
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,git,github,vscode" />
-</p>
+![My Skills](https://skillicons.dev/icons?i=html,css,js,bootstrap)
 
+**Tools**
+
+![Tools](https://skillicons.dev/icons?i=git,github,vscode)
 
 ---
 
@@ -37,25 +36,26 @@
 | 🍔 Urban Bites | Food Website |
 | 🛍️ ShopEasy | E-commerce Website |
 | 🏡 PrimeLiving | Real Estate Website |
-| 💻 Personal Portfolio | Developer Portfolio |
+| 💻 Personal Portfolio | My Developer Portfolio |
 
 ---
 
-## 📫 Connect With Me
+## 📊 My GitHub Journey
 
-<p align="left">
-  <a href="https://www.instagram.com/web_coder_pk/">
-    <img src="https://img.shields.io/badge/Instagram-Connect-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-  </a>
-  <a href="https://saud-memon-portfolio.netlify.app/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=netlify&logoColor=white" />
-  </a>
-</p>
+- 🌱 Continuously improving my coding skills.
+- 💡 Practicing through real-world projects.
+- 🎯 Working towards becoming a professional Frontend Developer.
 
 ---
 
-<h3 align="center">✨ Learning • Building • Growing ✨</h3>
+## 🤝 Connect With Me
 
-<p align="center">
-  ⭐ Thanks for visiting my GitHub profile!
-</p>
+- 🌐 **Portfolio:** [Visit My Portfolio](https://saud-memon-portfolio.netlify.app/)
+- 📸 **Instagram:** [@web_coder_pk](https://www.instagram.com/web_coder_pk/)
+- 💼 **LinkedIn:** [Connect With Me](https://www.linkedin.com/in/saud-memon-9549a5381/)
+
+---
+
+### ✨ Learning • Building • Growing
+
+⭐ Thanks for visiting my GitHub profile!
